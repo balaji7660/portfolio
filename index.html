@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balaji Tellamekala | Portfolio | Software Developer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal Portfolio of Balaji Tellamekala - Software Developer and Computer Science Engineering Student. Aspiring Java Developer specializing in Java, Web Technologies, and MySQL.">
+  <meta name="keywords" content="Balaji Tellamekala, Software Developer, Java Developer, Hyderabad, Computer Science Engineering, Portfolio, Full Stack Developer, Infosys Springboard">
+  <meta name="author" content="Balaji Tellamekala">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://balaji-tellamekala.github.io/">
+  <meta property="og:title" content="Balaji Tellamekala | Portfolio | Software Developer">
+  <meta property="og:description" content="Personal Portfolio of Balaji Tellamekala - Software Developer specializing in Java, Web Technologies, and MySQL.">
+  <meta property="og:image" content="assets/images/portfolio-preview.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://balaji-tellamekala.github.io/">
+  <meta property="twitter:title" content="Balaji Tellamekala | Portfolio | Software Developer">
+  <meta property="twitter:description" content="Personal Portfolio of Balaji Tellamekala - Software Developer specializing in Java, Web Technologies, and MySQL.">
+  <meta property="twitter:image" content="assets/images/portfolio-preview.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Google Fonts (Poppins & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Custom Glow Spotlight Tracker -->
+  <div class="mouse-glow" id="mouse-glow"></div>
+
+  <!-- Ambient Animated Background Blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <span class="logo-bracket">&lt;</span>Balaji<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
+      </div>
+      <div class="preloader-progress">
+        <div class="preloader-bar"></div>
+      </div>
+      <p class="preloader-text">Loading Excellence...</p>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar-header" id="navbar">
+    <div class="navbar-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-accent">&lt;</span>B<span class="logo-text">alaji</span> <span class="logo-accent">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#coding-profiles" class="nav-link">Profiles</a></li>
+          <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions (Theme Toggle & Hamburger) -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Menu Button">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section section-padding" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-greeting animate-reveal">Hi 👋 I'm</p>
+          <h1 class="hero-name animate-reveal delay-1">Balaji Tellamekala</h1>
+          <h2 class="hero-subtitle animate-reveal delay-2">
+            <span class="static-subtitle">Software Developer</span><br>
+            <span class="dynamic-typed" id="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero-description animate-reveal delay-3">
+            Aspiring Software Engineer focused on building robust Backend applications in Java, databases (MySQL), and scalable full-stack web solutions.
+          </p>
+          <div class="hero-actions animate-reveal delay-4">
+            <a href="assets/resume.pdf" class="btn btn-primary" download id="hero-download-resume">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i class="fa-solid fa-code"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-accent">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual animate-reveal delay-2">
+          <div class="profile-orbit-container">
+            <div class="profile-glow"></div>
+            <div class="profile-circle">
+              <img src="assets/images/profile.jpg" alt="Balaji Tellamekala Profile" class="profile-img" id="hero-profile-img">
+            </div>
+            
+            <!-- Floating Orbiting Tech Badges -->
+            <div class="orbiting-badge badge-java" title="Java"><i class="fa-brands fa-java"></i></div>
+            <div class="orbiting-badge badge-python" title="Python"><i class="fa-brands fa-python"></i></div>
+            <div class="orbiting-badge badge-html" title="HTML5"><i class="fa-brands fa-html5"></i></div>
+            <div class="orbiting-badge badge-css" title="CSS3"><i class="fa-brands fa-css3-alt"></i></div>
+            <div class="orbiting-badge badge-db" title="MySQL"><i class="fa-solid fa-database"></i></div>
+            <div class="orbiting-badge badge-git" title="Git"><i class="fa-brands fa-git-alt"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="about-section section-padding scroll-reveal-trigger" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-title-bar"></div>
+
+        <div class="about-grid">
+          <div class="about-text-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="about-headline">Who I Am</h3>
+            <p class="about-bio" id="about-bio-text">
+              I am a Computer Science Engineering student passionate about Java development, web technologies, and software engineering. I enjoy solving programming problems, building scalable applications, and continuously learning modern technologies. My goal is to become a skilled software engineer and contribute to impactful software products.
+            </p>
+            <div class="about-info-grid">
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-location-dot"></i> Location:</span>
+                <span class="info-value" id="about-location">Hyderabad, India</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-graduation-cap"></i> Education:</span>
+                <span class="info-value">B.Tech in CSE</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-bullseye"></i> Goal:</span>
+                <span class="info-value">Software Developer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Counter Cards Grid -->
+          <div class="about-counters-grid">
+            <div class="counter-card glass-card">
+              <div class="counter-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3 class="counter-num" data-target="6" id="counter-projects">0</h3>
+              <p class="counter-label">Projects Completed</p>
+            </div>
+            <div class="counter-card glass-card">
+              <div class="counter-icon"><i class="fa-solid fa-award"></i></div>
+              <h3 class="counter-num" data-target="4" id="counter-certs">0</h3>
+              <p class="counter-label">Certifications</p>
+            </div>
+            <div class="counter-card glass-card">
+              <div class="counter-icon"><i class="fa-solid fa-code"></i></div>
+              <h3 class="counter-num" data-target="450" id="counter-problems">0</h3>
+              <p class="counter-label">Problems Solved</p>
+            </div>
+            <div class="counter-card glass-card">
+              <div class="counter-icon"><i class="fa-solid fa-gears"></i></div>
+              <h3 class="counter-num" data-target="12" id="counter-techs">0</h3>
+              <p class="counter-label">Tech Stack Tools</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Horizontal Timeline: Education & Experience Combined -->
+        <div class="timeline-wrapper">
+          <h3 class="timeline-heading"><i class="fa-solid fa-route"></i> Academic & Professional Timeline</h3>
+          <div class="timeline-container">
+            <!-- Timeline Item: B.Tech -->
+            <div class="timeline-item glass-card education-card">
+              <div class="timeline-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+              <span class="timeline-date">2023 - Present</span>
+              <h4 class="timeline-title" id="timeline-btech-degree">B.Tech (CSE)</h4>
+              <p class="timeline-subtitle" id="timeline-btech-college">Narsimha Reddy Engineering College</p>
+              <div class="timeline-grade">CGPA: <strong id="timeline-btech-cgpa">8.7</strong></div>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+            </div>
+
+            <!-- Timeline Item: Intern -->
+            <div class="timeline-item glass-card intern-card featured-timeline-item">
+              <div class="timeline-badge badge-experience"><i class="fa-solid fa-briefcase"></i></div>
+              <span class="timeline-date">Oct 2025 - Jan 2026</span>
+              <h4 class="timeline-title" id="timeline-intern-role">Java Full Stack Intern</h4>
+              <p class="timeline-subtitle" id="timeline-intern-company">Infosys Springboard</p>
+              <ul class="timeline-bullets" id="timeline-intern-bullets">
+                <li>Developed and maintained backend logic in Java and SQL.</li>
+                <li>Collaborated on Agile code reviews.</li>
+              </ul>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+            </div>
+
+            <!-- Timeline Item: Intermediate -->
+            <div class="timeline-item glass-card education-card">
+              <div class="timeline-badge"><i class="fa-solid fa-school"></i></div>
+              <span class="timeline-date">2021 - 2023</span>
+              <h4 class="timeline-title" id="timeline-inter-degree">Intermediate (Class XII)</h4>
+              <p class="timeline-subtitle" id="timeline-inter-college">Sri Chaitanya Junior College</p>
+              <div class="timeline-grade">CGPA: <strong id="timeline-inter-cgpa">9.2</strong></div>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Vijayawada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section class="skills-section section-padding scroll-reveal-trigger" id="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="section-title-bar"></div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title"><i class="fa-solid fa-code"></i> Programming Languages</h3>
+            <div class="skill-bars-container" id="programming-skills-container">
+              <!-- Dynamically populated, fallback hardcoded -->
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 100%;"></div></div>
+              </div>
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-bar-wrapper">
+                <div class="skill-info">
+                  <span class="skill-name">C</span>
+                  <span class="skill-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Development, Database & Frameworks -->
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title"><i class="fa-solid fa-globe"></i> Web & Database</h3>
+            <div class="skill-badges-container">
+              <div class="skill-badge"><i class="fa-brands fa-html5"></i> HTML</div>
+              <div class="skill-badge"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+              <div class="skill-badge"><i class="fa-brands fa-java"></i> Spring Boot</div>
+              <div class="skill-badge"><i class="fa-solid fa-database"></i> MySQL</div>
+            </div>
+          </div>
+
+          <!-- Developer Tools, Concepts & Traits -->
+          <div class="skill-category-card glass-card">
+            <h3 class="skill-category-title"><i class="fa-solid fa-gears"></i> Tools & Concepts</h3>
+            <div class="skill-badges-container">
+              <div class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git</div>
+              <div class="skill-badge"><i class="fa-brands fa-github"></i> GitHub</div>
+              <div class="skill-badge"><i class="fa-solid fa-wrench"></i> Maven</div>
+              <div class="skill-badge"><i class="fa-solid fa-diagram-project"></i> OOP</div>
+              <div class="skill-badge"><i class="fa-solid fa-users"></i> Agile</div>
+              <div class="skill-badge"><i class="fa-solid fa-sitemap"></i> DSA (Arrays, Strings, Linked Lists, Sorting, Searching)</div>
+              <div class="skill-badge"><i class="fa-solid fa-check"></i> Adaptability</div>
+              <div class="skill-badge"><i class="fa-solid fa-clock"></i> Time Management</div>
+              <div class="skill-badge"><i class="fa-solid fa-handshake"></i> Team Work</div>
+              <div class="skill-badge"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="projects-section section-padding scroll-reveal-trigger" id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="section-title-bar"></div>
+
+        <div class="projects-container">
+          <!-- Featured Project Large Card -->
+          <div class="featured-project-card glass-card" id="main-featured-project">
+            <div class="project-mockup-side">
+              <div class="laptop-mockup">
+                <div class="screen-frame">
+                  <div class="screen-glare"></div>
+                  <img src="assets/project-images/service_booking.jpg" alt="Localized Service Booking App Preview" class="screen-image" id="project-screenshot-img">
+                  <!-- Fallback beautiful overlay inside screen frame -->
+                  <div class="screen-fallback-overlay">
+                    <i class="fa-solid fa-house-chimney-crack"></i>
+                    <span>Service Connect Portal</span>
+                  </div>
+                </div>
+                <div class="laptop-keyboard-base"></div>
+              </div>
+            </div>
+            <div class="project-info-side">
+              <span class="project-tag">Featured Java Full Stack App</span>
+              <h3 class="project-title" id="project-title">Localized Service Booking App</h3>
+              <p class="project-description" id="project-desc">
+                A Java Full Stack web application that connects users with nearby service providers such as plumbers and electricians. Features real-time bookings, provider locations, custom scheduling, and user credentials panels.
+              </p>
+              
+              <h4 class="project-features-title">Core Implementation Details</h4>
+              <ul class="project-features-list" id="project-features">
+                <li><strong>User Registration & Credentials System</strong>: Seamless login and profile management.</li>
+                <li><strong>Real-time Dispatch Mechanism</strong>: Connects plumbers/electricians with active local bookings.</li>
+                <li><strong>Search & Filter Module</strong>: Find nearest providers sorted by service types and ratings.</li>
+              </ul>
+
+              <div class="project-tech-tags" id="project-tech-tags">
+                <span class="tech-tag-badge">Java</span>
+                <span class="tech-tag-badge">HTML</span>
+                <span class="tech-tag-badge">CSS</span>
+                <span class="tech-tag-badge">MySQL</span>
+                <span class="tech-tag-badge">Git</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary" id="project-live-btn" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#" class="btn btn-secondary" id="project-git-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub Repository</a>
+              </div>
+            </div>
+          </div>
+          <div id="secondary-projects-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Coding Profiles Section -->
+    <section class="profiles-section section-padding scroll-reveal-trigger" id="coding-profiles">
+      <div class="container">
+        <h2 class="section-title">Coding Profiles</h2>
+        <div class="section-title-bar"></div>
+        <p class="section-subtitle">Real-time statistics from competitive programming and coding portals.</p>
+
+        <div class="profiles-grid" id="coding-profiles-grid">
+          <!-- 1. GitHub Card -->
+          <div class="profile-card glass-card" id="profile-github">
+            <div class="card-glow"></div>
+            <div class="profile-platform-header">
+              <i class="fa-brands fa-github platform-icon"></i>
+              <h3 class="platform-name">GitHub</h3>
+            </div>
+            <p class="profile-username" id="github-uname">@Balaji</p>
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-value" id="github-repos">15</span>
+                <span class="stat-label">Repositories</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="github-contrib">320+</span>
+                <span class="stat-label">Contributions</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary btn-full" id="github-link" target="_blank">Visit GitHub <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+
+          <!-- 2. LeetCode Card -->
+          <div class="profile-card glass-card" id="profile-leetcode">
+            <div class="card-glow"></div>
+            <div class="profile-platform-header">
+              <div class="custom-platform-icon leetcode-icon">LC</div>
+              <h3 class="platform-name">LeetCode</h3>
+            </div>
+            <p class="profile-username" id="leetcode-uname">@balaji_leetcode</p>
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-value" id="leetcode-solved">250+</span>
+                <span class="stat-label">Solved</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="leetcode-rank">Top 15%</span>
+                <span class="stat-label">Ranking</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary btn-full" id="leetcode-link" target="_blank">Visit LeetCode <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+
+          <!-- 3. CodeChef Card -->
+          <div class="profile-card glass-card" id="profile-codechef">
+            <div class="card-glow"></div>
+            <div class="profile-platform-header">
+              <div class="custom-platform-icon codechef-icon">CC</div>
+              <h3 class="platform-name">CodeChef</h3>
+            </div>
+            <p class="profile-username" id="codechef-uname">@balaji_codechef</p>
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-value" id="codechef-rating">1550</span>
+                <span class="stat-label">Rating</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="codechef-stars">2 ★</span>
+                <span class="stat-label">Division</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary btn-full" id="codechef-link" target="_blank">Visit CodeChef <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+
+          <!-- 4. HackerRank Card -->
+          <div class="profile-card glass-card" id="profile-hackerrank">
+            <div class="card-glow"></div>
+            <div class="profile-platform-header">
+              <i class="fa-brands fa-hackerrank platform-icon"></i>
+              <h3 class="platform-name">HackerRank</h3>
+            </div>
+            <p class="profile-username" id="hackerrank-uname">@balaji_hackerrank</p>
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-value text-sm" id="hackerrank-badges">5 Badges</span>
+                <span class="stat-label">Gold Level</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="hackerrank-stars">5 ★</span>
+                <span class="stat-label">Java Mastery</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary btn-full" id="hackerrank-link" target="_blank">Visit HackerRank <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+
+          <!-- 5. GeeksforGeeks Card -->
+          <div class="profile-card glass-card" id="profile-geeksforgeeks">
+            <div class="card-glow"></div>
+            <div class="profile-platform-header">
+              <div class="custom-platform-icon gfg-icon">G</div>
+              <h3 class="platform-name">GFG</h3>
+            </div>
+            <p class="profile-username" id="gfg-uname">@balaji_gfg</p>
+            <div class="profile-stats-grid">
+              <div class="stat-box">
+                <span class="stat-value" id="gfg-solved">120+</span>
+                <span class="stat-label">Solved</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" id="gfg-score">420</span>
+                <span class="stat-label">Score</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary btn-full" id="gfg-link" target="_blank">Visit GeeksforGeeks <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GitHub Contribution Section -->
+    <section class="github-activity-section section-padding scroll-reveal-trigger" id="github-activity">
+      <div class="container">
+        <h2 class="section-title">GitHub Activity</h2>
+        <div class="section-title-bar"></div>
+        
+        <div class="github-activity-grid">
+          <!-- Calendar contribution mockup -->
+          <div class="github-calendar-card glass-card">
+            <h3 class="activity-card-title"><i class="fa-solid fa-calendar-days"></i> Contribution History</h3>
+            <div class="calendar-wrapper">
+              <div class="calendar-scroll-box">
+                <div class="calendar-grid" id="github-calendar-grid">
+                  <!-- Dynamic grid generated in script.js -->
+                </div>
+              </div>
+              <div class="calendar-footer">
+                <span>Less</span>
+                <div class="legend-color legend-0"></div>
+                <div class="legend-color legend-1"></div>
+                <div class="legend-color legend-2"></div>
+                <div class="legend-color legend-3"></div>
+                <div class="legend-color legend-4"></div>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic repositories list -->
+          <div class="github-repos-card glass-card">
+            <h3 class="activity-card-title"><i class="fa-solid fa-book-bookmark"></i> Active Repositories</h3>
+            <div class="repos-list" id="github-repos-list">
+              <!-- Dynamically populated or fallback fallback -->
+              <div class="repo-item">
+                <a href="#" class="repo-title">localized-service-booking</a>
+                <p class="repo-desc">Java full-stack portal linking service providers and users.</p>
+                <div class="repo-footer">
+                  <span class="repo-lang"><span class="lang-color java-color"></span> Java</span>
+                  <span class="repo-stars"><i class="fa-solid fa-star"></i> 4</span>
+                </div>
+              </div>
+              <div class="repo-item">
+                <a href="#" class="repo-title">problem-solving-java</a>
+                <p class="repo-desc">Leetcode, CodeChef, and HackerRank algorithm solutions.</p>
+                <div class="repo-footer">
+                  <span class="repo-lang"><span class="lang-color java-color"></span> Java</span>
+                  <span class="repo-stars"><i class="fa-solid fa-star"></i> 2</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Certifications Section -->
+    <section class="certifications-section section-padding scroll-reveal-trigger" id="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="section-title-bar"></div>
+
+        <div class="certs-grid" id="certifications-grid">
+          <!-- Certificates populated from script.js / fallback below -->
+          <div class="cert-card glass-card">
+            <div class="cert-icon-box"><i class="fa-solid fa-file-signature"></i></div>
+            <h3 class="cert-title">Java Full Stack Internship</h3>
+            <p class="cert-org">Infosys Springboard</p>
+            <span class="cert-date">Issued Jan 2026</span>
+            <a href="#" class="btn btn-secondary btn-sm cert-verify-btn" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-icon-box"><i class="fa-solid fa-file-signature"></i></div>
+            <h3 class="cert-title">Java Programming Certificate</h3>
+            <p class="cert-org">Oracle Academy / Coursera</p>
+            <span class="cert-date">Issued Nov 2025</span>
+            <a href="#" class="btn btn-secondary btn-sm cert-verify-btn" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Resume Preview Section -->
+    <section class="resume-section section-padding scroll-reveal-trigger" id="resume">
+      <div class="container">
+        <h2 class="section-title">My Resume</h2>
+        <div class="section-title-bar"></div>
+
+        <div class="resume-container glass-card">
+          <div class="resume-header">
+            <div class="resume-title-group">
+              <i class="fa-solid fa-file-pdf resume-pdf-icon"></i>
+              <div>
+                <h3>Balaji_Tellamekala_Resume.pdf</h3>
+                <p>Curriculum Vitae • 1 Page • Updated Recently</p>
+              </div>
+            </div>
+            <div class="resume-header-actions">
+              <a href="assets/resume.pdf" class="btn btn-primary" download id="resume-download-btn"><i class="fa-solid fa-download"></i> Download</a>
+              <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" id="resume-view-btn"><i class="fa-solid fa-eye"></i> View Fullscreen</a>
+            </div>
+          </div>
+          
+          <div class="resume-preview-box">
+            <!-- Simulated stylized mini resume representation inside browser -->
+            <div class="resume-document-mock">
+              <div class="resume-mock-header">
+                <h2>BALAJI TELLAMEKALA</h2>
+                <p>Software Developer | Hyderabad | balajit7660@gmail.com</p>
+              </div>
+              <div class="resume-mock-divider"></div>
+              <div class="resume-mock-section">
+                <h3>Summary</h3>
+                <p>Aspiring software developer with a strong foundation in Java, Python, and web development (HTML, CSS), along with hands-on experience in MySQL and Git. Skilled in problem solving and building efficient, reliable applications...</p>
+              </div>
+              <div class="resume-mock-section">
+                <h3>Education</h3>
+                <p><strong>B.Tech in Computer Science Engineering (2023 - Present)</strong> - Narsimha Reddy Engineering College | CGPA: 8.7</p>
+                <p><strong>Intermediate Education (2021 - 2023)</strong> - Sri Chaitanya Junior College | CGPA: 9.2</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Section (Redesigned) -->
+    <section class="contact-section section-padding scroll-reveal-trigger" id="contact">
+      <div class="container">
+        <div class="contact-grid split-layout">
+          <!-- Left Column: Info & Socials -->
+          <div class="contact-info-column split-left">
+            <h2 class="hero-title contact-hero-title">Let's Engineer <br><span class="gradient-text">Your Vision.</span></h2>
+            <p class="contact-hero-subtitle">I specialize in building scalable, high-performance applications. Whether you need a complex platform or a sleek marketing site, I write code that matters.</p>
+            
+            <div class="status-pill">
+              <span class="status-dot"></span> Usually replies within 24 hours
+            </div>
+
+            <div class="contact-info-list modern-list">
+              <div class="info-detail-item modern-card">
+                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="detail-text">
+                  <span class="detail-label">EMAIL</span>
+                  <a href="mailto:balajit7660@gmail.com" id="contact-email">balajit7660@gmail.com</a>
+                </div>
+              </div>
+              <div class="info-detail-item modern-card">
+                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="detail-text">
+                  <span class="detail-label">LOCATION</span>
+                  <span id="contact-loc">Hyderabad, India</span>
+                </div>
+              </div>
+              <div class="info-detail-item modern-card">
+                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="detail-text">
+                  <span class="detail-label">PHONE</span>
+                  <a href="tel:7660849386" id="contact-phone">+91 76608 49386</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="socials-wrapper">
+              <h4 class="socials-title-sm">CONNECT ON SOCIALS</h4>
+              <div class="social-icons-container modern-socials" id="contact-social-icons">
+                <a href="#" class="social-icon-btn github" id="social-github" title="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-icon-btn linkedin" id="social-linkedin" title="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon-btn instagram" id="social-instagram" title="Instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: The Form -->
+          <div class="contact-form-column split-right">
+            <div class="contact-form glass-card modern-form-card">
+              <h3 class="form-title">Start a Project</h3>
+              <form id="contact-form" novalidate>
+                <div class="form-row multi-col">
+                  <div class="form-group half-width">
+                    <label for="name">Your Name</label>
+                    <div class="input-wrapper modern-input">
+                      <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                  </div>
+                  <div class="form-group half-width">
+                    <label for="email">Email Address</label>
+                    <div class="input-wrapper modern-input">
+                      <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group selector-group">
+                  <label>Service Required</label>
+                  <div class="chip-container" id="service-chips">
+                    <button type="button" class="form-chip active" data-value="Full Stack Dev">Full Stack Dev</button>
+                    <button type="button" class="form-chip" data-value="Frontend Dev">Frontend Dev</button>
+                    <button type="button" class="form-chip" data-value="Backend Dev">Backend Dev</button>
+                    <button type="button" class="form-chip" data-value="Cloud / AWS">Cloud / AWS</button>
+                    <button type="button" class="form-chip" data-value="UI/UX Design">UI/UX Design</button>
+                    <button type="button" class="form-chip" data-value="Mobile App Dev">Mobile App Dev</button>
+                    <button type="button" class="form-chip" data-value="DevOps">DevOps</button>
+                  </div>
+                  <input type="hidden" id="service_required" name="service_required" value="Full Stack Dev">
+                </div>
+
+                <div class="form-group selector-group">
+                  <label>Project Budget</label>
+                  <div class="chip-container" id="budget-chips">
+                    <button type="button" class="form-chip" data-value="< $1k">< $1k</button>
+                    <button type="button" class="form-chip active" data-value="$1k - $5k">$1k - $5k</button>
+                    <button type="button" class="form-chip" data-value="$5k - $10k">$5k - $10k</button>
+                    <button type="button" class="form-chip" data-value="$10k+">$10k+</button>
+                  </div>
+                  <input type="hidden" id="project_budget" name="project_budget" value="$1k - $5k">
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Project Details</label>
+                  <div class="input-wrapper modern-input">
+                    <textarea id="message" name="message" rows="4" placeholder="Tell me about your project goals and timeline..." required></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-submit full-width-btn" id="submit-btn">
+                    <span class="btn-text">Send Message <i class="fa-solid fa-paper-plane"></i></span>
+                    <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                    <span class="btn-success-icon"><i class="fa-solid fa-circle-check"></i> Sent!</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <p class="footer-copyright">Made with ❤️ by <span class="footer-highlight">Balaji Tellamekala</span></p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#coding-profiles">Profiles</a>
+      </div>
+      <div class="footer-actions">
+        <a href="#home" class="back-to-top-btn" id="back-to-top" aria-label="Back to Top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confetti Effects (Loaded for contact form submit) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- App Configurations and Logic -->
+  <script src="config.js?v=1.0.1"></script>
+  <script src="script.js?v=1.0.1"></script>
+</body>
+</html>
