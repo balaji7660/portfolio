@@ -612,13 +612,7 @@ function initializeFromConfig(config) {
     const secondaryProjects = config.projects.slice(1);
     secondaryProjects.forEach(proj => {
       const card = document.createElement('div');
-      card.className = 'glass-card scroll-reveal reveal-visible';
-      card.style.marginTop = '30px';
-      card.style.padding = '35px';
-      card.style.display = 'grid';
-      card.style.gridTemplateColumns = '1fr 1.2fr';
-      card.style.gap = '40px';
-      card.style.alignItems = 'center';
+      card.className = 'glass-card secondary-project-card scroll-reveal reveal-visible';
       
       const techTagsHTML = proj.technologies.map(tech => 
         `<span class="tech-tag-badge">${tech}</span>`
@@ -797,5 +791,23 @@ async function fetchCodingStats(config) {
         }
       })
       .catch(err => console.log('LeetCode API fetch error or timeout:', err));
+  }
+
+  // 3. Fetch GeeksforGeeks stats dynamically using unofficial API
+  if (cProfiles.geeksforgeeks && cProfiles.geeksforgeeks.username) {
+    const gfgUser = cProfiles.geeksforgeeks.username;
+    
+    fetch(`https://gfgstatscard.vercel.app/${gfgUser}?raw=true`)
+      .then(res => res.json())
+      .then(data => {
+        if (data && data.userHandle) {
+          const solvedEl = document.getElementById('gfg-solved');
+          if (solvedEl) solvedEl.textContent = data.total_problems_solved;
+
+          const scoreEl = document.getElementById('gfg-score');
+          if (scoreEl) scoreEl.textContent = data.total_score;
+        }
+      })
+      .catch(err => console.log('GeeksforGeeks API fetch error:', err));
   }
 }
